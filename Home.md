@@ -1,7 +1,7 @@
 # Welcome!
 ***Home of the first ever modding API expansion for Civ VI!*** 🤯
 
-Civ V has Vox Populi, and now we've got this. Currently, this project is maintained by [WildW](https://github.com/Wild-W) alone.
+Civ V has [Vox Populi](https://github.com/LoneGazebo/Community-Patch-DLL/), and now we've got this. Currently, this project is maintained by [WildW](https://github.com/Wild-W) alone.
 
 ## Features
 This project is only in its infancy, but it's still mighty powerful!
