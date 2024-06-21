@@ -1,5 +1,3 @@
-# Objects
-
 # Plot
 
 ## Instanced Members
