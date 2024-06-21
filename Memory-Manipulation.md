@@ -1,0 +1,83 @@
+# Memory Manipulation
+One of the core features of this mod is the ability to directly fetch and manipulate program memory during runtime. What this means for you, the mod creator, is that you can change *any* number or string that exists within the game, provided you know its virtual address.
+
+Inspired by [LunaLua](https://github.com/WohlSoft/LunaLua)
+> ⚠️ **Warning**\
+> Directly manipulating memory may lead to unexpected behavior, including crashing the game.\
+> Make sure you know what your code is doing before you ship it in a mod.
+
+## Global Members
+
+### Field Types
+| Name | Value | Type | Alignment |
+| - | - | - | - |
+| FIELD_BYTE | 0 | `unsigned char` | 1 byte |
+| FIELD_SHORT | 1 | `short` | 2 bytes |
+| FIELD_UNSIGNED_SHORT | 2 | `unsigned short` | 2 bytes |
+| FIELD_INT | 3 | `int` | 4 bytes |
+| FIELD_UNSIGNED_INT | 4 | `unsigned int` | 4 bytes |
+| FIELD_LONG_LONG_INT | 5 | `long long int` | 8 bytes |
+| FIELD_UNSIGNED_LONG_LONG_INT | 6 | `unsigned long long int` | 8 bytes |
+| FIELD_CHAR | 7 | `char` | 1 byte |
+| FIELD_FLOAT | 8 | `float` | 4 bytes |
+| FIELD_DOUBLE | 9 | `double` | 8 bytes |
+| FIELD_C_STRING | 10 | `char*` | 8 bytes |
+| FIELD_BOOL | 11 | `bool` | 1 byte |
+
+### Mem
+Manipulates and returns global GameCore memory.
+
+#### Parameters
+| Parameter | Type | Description |
+| - | - | - |
+| address | `integer` | Offset address to a piece of memory in GameCore. |
+| fieldType | `FieldType` | The type of memory stored at the address. This information is used to interpret and modify the data correctly. |
+| newValue | `number\|string\|nil` | The new value to be stored in the address. Optional. |
+
+#### Returns
+| Return | Type | Description |
+| - | - | - |
+| value | `string\|number\|nil` | The value at the address. `nil` if a third argument is passed. |
+
+#### Example
+```lua
+-- Get the maximum turns in the game
+local maxTurns: number = Mem(GetGame() + 0x2c, FIELD_INT)
+-- Set the maximum turns to something else
+Mem(GetGame() + 0xd80, FIELD_INT, 1001)
+```
+
+### ObjMem
+Manipulates and returns instanced memory.
+
+#### Parameters
+| Parameter | Type | Description |
+| - | - | - |
+| object | `object` | A valid object with the `__instance` field. |
+| address | `integer` | Offset address to a piece of memory in GameCore. |
+| fieldType | `FieldType` | The type of memory stored at the address. This information is used to interpret and modify the data correctly. |
+| newValue | `number\|string\|nil` | The new value to be stored in the address. Optional. |
+
+#### Returns
+| Return | Type | Description |
+| - | - | - |
+| value | `string\|number\|nil` | The value at the address. `nil` if a third argument is passed. |
+
+#### Example
+```lua
+-- Get the appeal of a plot
+local appeal = ObjMem(pPlot, 0x4a, FIELD_SHORT)
+-- Set the appeal of a plot
+ObjMem(pPlot, 0x4a, FIELD_SHORT, 900)
+```
+
+## Known offsets
+
+### Global
+
+### Instanced
+
+#### Plot
+| Address | FieldType | Description |
+| - | - | - |
+| 0x4a | FIELD_SHORT | The appeal of the plot |
