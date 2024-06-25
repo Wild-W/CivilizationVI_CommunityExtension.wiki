@@ -31,3 +31,33 @@ Finds a city to add a great work to.
 | Parameter | Type | Description |
 | - | - | - |
 | greatWorkIndex | `integer` | Index column from the GreatWorks table in the Gameplay database. |
+
+# PlayerInfluence
+
+## Instanced Members
+> 🗣️ **Notice**\
+> Instanced methods should be indexed with `:` when called.
+
+### SetTokensToGive
+Sets the number of free envoys.
+
+#### Parameters
+| Parameter | Type | Description |
+| - | - | - |
+| amount | `integer` | Number of envoys. |
+
+### SetPoints
+Sets the influence points.
+
+#### Parameters
+| Parameter | Type | Description |
+| - | - | - |
+| amount | `number` | Number of influence points. |
+
+### AdjustPoints
+Adjusts the influence points.
+
+#### Parameters
+| Parameter | Type | Description |
+| - | - | - |
+| amount | `number` | Number to adjust influence points by. |
