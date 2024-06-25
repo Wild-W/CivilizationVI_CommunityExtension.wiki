@@ -52,7 +52,7 @@ Sets the influence points.
 #### Parameters
 | Parameter | Type | Description |
 | - | - | - |
-| amount | `number` | Number of influence points. |
+| amount | `number` | Number of influence points. Overflow carries over. Total influence points are clamped to a lower bound of 0. |
 
 ### AdjustPoints
 Adjusts the influence points.
@@ -60,4 +60,4 @@ Adjusts the influence points.
 #### Parameters
 | Parameter | Type | Description |
 | - | - | - |
-| amount | `number` | Number to adjust influence points by. |
+| amount | `number` | Number to adjust influence points by. Overflow carries over. Total influence points are clamped to a lower bound of 0. |
