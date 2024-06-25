@@ -17,3 +17,17 @@
 | Parameter | Type | Description |
 | - | - | - |
 | toLock | `boolean` | `true` to lock the appeal, `false` to unlock it. This will not prevent direct memory manipulation. |
+
+# PlayerCities
+
+## Instanced Members
+> 🗣️ **Notice**\
+> Instanced methods should be indexed with `:` when called.
+
+### AddGreatWork
+Finds a city to add a great work to.
+
+#### Parameters
+| Parameter | Type | Description |
+| - | - | - |
+| greatWorkIndex | `integer` | Index column from the GreatWorks table in the Gameplay database. |
