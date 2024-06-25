@@ -80,4 +80,9 @@ ObjMem(pPlot, 0x4a, FIELD_SHORT, 900)
 #### Plot
 | Address | FieldType | Description |
 | - | - | - |
-| 0x4a | FIELD_SHORT | The appeal of the plot |
+| 0x4a | FIELD_SHORT | The appeal of the plot. |
+
+#### PlayerInfluence
+| Address | FieldType | Description |
+| - | - | - |
+| 0xb8 | FIELD_UNSIGNED_INT | The total influence points, multiplied by 256. |
