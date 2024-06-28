@@ -65,8 +65,6 @@ ObjMem(pPlot, 0x4a, FIELD_SHORT, 900)
 
 ## Known offsets
 
-### Global
-
 ### Instanced
 
 #### Plot
