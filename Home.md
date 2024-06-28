@@ -13,9 +13,9 @@ This project is only in its infancy, but it's still mighty powerful!
 * Database extensions
   * Currently unsupported, but planned!
 
-## Get Started
+## Getting Started
 
-## FAQ
+//Todo
 
 ## Contributing
 I appreciate your support. I mean that.
