@@ -25,7 +25,7 @@ Inspired by [LunaLua](https://github.com/WohlSoft/LunaLua)
 | FIELD_BOOL | 11 | `bool` | 1 byte |
 
 ### Mem
-Manipulates and returns global GameCore memory.
+Manipulates and returns global GameCore memory. *Usually not that useful, for most purposes you'll want [ObjMem](#ObjMem)*
 
 #### Parameters
 | Parameter | Type | Description |
@@ -38,14 +38,6 @@ Manipulates and returns global GameCore memory.
 | Return | Type | Description |
 | - | - | - |
 | value | `string\|number\|nil` | The value at the address. `nil` if a third argument is passed. |
-
-#### Example
-```lua
--- Get the maximum turns in the game
-local maxTurns: number = Mem(GetGame() + 0x2c, FIELD_INT)
--- Set the maximum turns to something else
-Mem(GetGame() + 0xd80, FIELD_INT, 1001)
-```
 
 ### ObjMem
 Manipulates and returns instanced memory.
