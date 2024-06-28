@@ -25,7 +25,7 @@ Inspired by [LunaLua](https://github.com/WohlSoft/LunaLua)
 | FIELD_BOOL | 11 | `bool` | 1 byte |
 
 ### Mem
-Manipulates and returns global GameCore memory. *Usually not that useful, for most purposes you'll want [ObjMem](#ObjMem)*
+Manipulates and returns global GameCore memory. *Usually not that useful, for most purposes you'll want [ObjMem](#ObjMem)*.
 
 #### Parameters
 | Parameter | Type | Description |
