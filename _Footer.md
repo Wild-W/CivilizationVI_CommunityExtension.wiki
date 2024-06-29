@@ -1,1 +1,1 @@
-<div style="text-align: center;">[Back to Top](#top)</div>
+<div align="center">[Back to Top](#top)</div>
