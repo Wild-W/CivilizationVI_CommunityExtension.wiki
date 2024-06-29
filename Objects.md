@@ -61,3 +61,18 @@ Adjusts the influence points.
 | Parameter | Type | Description |
 | - | - | - |
 | amount | `number` | Number to adjust influence points by. Overflow carries over. Total influence points are clamped to a lower bound of 0. |
+
+# GameDiplomacy
+
+## Instanced Members
+> 🗣️ **Notice**\
+> Instanced methods should be indexed with `:` when called.
+
+### ChangeGrievanceScore
+
+#### Parameters
+| Parameter | Type | Description |
+| - | - | - |
+| player1Id | `integer` | ID of the receiving player. |
+| player2Id | `integer` | ID of the inflicting player. |
+| amount | `integer` | Total score change, can be negative. |
