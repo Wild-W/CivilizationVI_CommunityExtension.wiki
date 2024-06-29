@@ -59,7 +59,10 @@ Gives a player ownership of a great work.
 
 #### Example
 ```lua
+-- Create or find the great work
 local greatWorkListIndex = CultureManager.FindOrAddGreatWork(GameInfo.GreatWorks.GREATWORK_MICHELANGELO_1.Index)
+-- Give the great work to a player
 CultureManager.SetGreatWorkPlayer(greatWorkListIndex, somePlayerId)
+-- Add it to one of their cities if possible
 Players[somePlayerId]:GetCities():AddGreatWork(greatWorkListIndex)
 ```
