@@ -25,7 +25,7 @@
 > Instanced methods should be indexed with `:` when called.
 
 ### AddGreatWork
-Finds a city to add a great work to.
+Finds a city to move a great work to. (Must already exist in game, I think)
 
 #### Parameters
 | Parameter | Type | Description |
