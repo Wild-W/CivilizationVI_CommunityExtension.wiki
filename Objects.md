@@ -69,6 +69,7 @@ Adjusts the influence points.
 > Instanced methods should be indexed with `:` when called.
 
 ### ChangeGrievanceScore
+Changes the number of grievances between players. Does not immediately update UI.
 
 #### Parameters
 | Parameter | Type | Description |
