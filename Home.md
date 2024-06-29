@@ -13,7 +13,9 @@ This project is only in its infancy, but it's still mighty powerful!
 
 ## Getting Started
 
-//Todo
+Tell your users to download this mod from the github or steam workshop post. As long as this mod is active, API changes are in effect.
+
+A full guide and tutorial will be available eventually.
 
 ## Contributing
 I appreciate your support. I mean that.
