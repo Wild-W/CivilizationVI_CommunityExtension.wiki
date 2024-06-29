@@ -1,1 +1,1 @@
-[Back to Top](#top)
+<center>[Back to Top](#top)</center>
