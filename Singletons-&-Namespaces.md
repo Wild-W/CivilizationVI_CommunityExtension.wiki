@@ -27,3 +27,21 @@
 | city | `City` | City to build or remove trading post from. |
 | playerId | `integer` | ID of the player with the trading post. |
 | toConstruct | `boolean` | Whether it has been constructed. |
+
+# CultureManager
+
+## Static Members
+> 🗣️ **Notice**\
+> Static methods should be indexed with `.`
+
+### FindOrAddGreatWork
+
+#### Parameters
+| Parameter | Type | Description |
+| - | - | - |
+| greatWorkIndex | `integer` | `Index` column from the `GreatWorks` database table. |
+
+#### Returns
+| Return | Type | Description |
+| - | - | - |
+| greatWorkListIndex | `integer` | Internal ID for great works that get created in-game. |
