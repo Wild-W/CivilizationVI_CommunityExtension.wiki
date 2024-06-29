@@ -30,7 +30,7 @@ Finds a city to move a great work into.
 #### Parameters
 | Parameter | Type | Description |
 | - | - | - |
-| greatWorkListIndex | `integer` | This is **not** the `Index` column from the `GreatWorks` table. This is an integer assigned to great works that get created in-game by [CultureManager.FindOrAddGreatWork](/CivilizationVI_CommunityExtension/wiki/Singletons-&-Namespaces#FindOrAddGreatWork). |
+| greatWorkListIndex | `integer` | This is **not** the `Index` column from the `GreatWorks` table. This is an integer assigned to great works that get created in-game by [CultureManager.FindOrAddGreatWork](/Wild-W/CivilizationVI_CommunityExtension/wiki/Singletons-&-Namespaces#FindOrAddGreatWork). |
 
 # PlayerInfluence
 
