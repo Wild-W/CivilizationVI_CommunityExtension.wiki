@@ -13,7 +13,7 @@ This project is only in its infancy, but it's still mighty powerful!
 
 ## Getting Started
 
-Tell your users to download this mod from the github or steam workshop post. As long as this mod is active, API changes are in effect.
+Tell your users to download this mod from the github or steam workshop post. As long as this mod is active, API changes are in effect. This mod is as simple as a dependency to add as any other utility mod.
 
 A full guide and tutorial will be available eventually.
 
