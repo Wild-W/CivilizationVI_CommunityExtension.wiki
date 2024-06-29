@@ -20,6 +20,7 @@
 > Static methods should be indexed with `.`
 
 ### SetHasConstructedTradingPost
+Creates or destroys a trading post.
 
 #### Parameters
 | Parameter | Type | Description |
@@ -35,6 +36,7 @@
 > Static methods should be indexed with `.`
 
 ### FindOrAddGreatWork
+Finds or creates a new great work in-game given its database index.
 
 #### Parameters
 | Parameter | Type | Description |
@@ -45,3 +47,19 @@
 | Return | Type | Description |
 | - | - | - |
 | greatWorkListIndex | `integer` | Internal ID for great works that get created in-game. |
+
+### SetGreatWorkPlayer
+Gives a player ownership of a great work.
+
+#### Parameters
+| Parameter | Type | Description |
+| - | - | - |
+| greatWorkListIndex | `integer` | Internal ID for great works that get created in-game. |
+| playerId | `integer` | ID of the player to give ownership to. |
+
+#### Example
+```lua
+local greatWorkListIndex = CultureManager.FindOrAddGreatWork(GameInfo.GreatWorks.GREATWORK_MICHELANGELO_1.Index)
+CultureManager.SetGreatWorkPlayer(greatWorkListIndex, somePlayerId)
+Players[somePlayerId]:GetCities():AddGreatWork(greatWorkListIndex)
+```
