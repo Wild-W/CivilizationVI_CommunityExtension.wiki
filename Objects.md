@@ -94,7 +94,7 @@ Spends a governor title and assigns a promotion to a player's governor. Governor
 | Parameter | Type | Description |
 | - | - | - |
 | governorIndex | `integer` | `Index` column from the `Governors` table. |
-| governorPromotionIndex | `integer` | `Index` column from the `GovernorPromotions` table. If the promotion doesn't exist for the given governor nothing should happen (needs more testing). If the promotion exists but is not accessible yet on the promotion tree, the promotion will be granted. |
+| governorPromotionIndex | `integer` | `Index` column from the `GovernorPromotions` table. If the promotion doesn't exist for the given governor it won't be granted (needs more testing). If the promotion exists but is not accessible yet on the promotion tree, the promotion will be granted. |
 
 #### Returns
 | Return | Type | Description |
