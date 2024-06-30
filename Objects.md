@@ -77,3 +77,25 @@ Changes the number of grievances between players. Does not immediately update UI
 | player1Id | `integer` | ID of the receiving player. |
 | player2Id | `integer` | ID of the inflicting player. |
 | amount | `integer` | Total score change, can be negative. |
+
+# PlayerGovernors
+
+## Instanced Members
+> 🗣️ **Notice**\
+> Instanced methods should be indexed with `:` when called.
+
+### PromoteGovernor
+> 🌙 **Nightly**\
+> This feature isn't released yet.\
+Spends a governor title and assigns a promotion to a player's governor. Governor titles spent can be higher than the number earned, so you should balance each call of `PromoteGovernor` with `ChangeGovernorPoints(1)` or manually adjust the counters with memory manipulation.
+
+#### Parameters
+| Parameter | Type | Description |
+| - | - | - |
+| governorIndex | `integer` | `Index` column from the `Governors` table. |
+| governorPromotionIndex | `integer` | `Index` column from the `GovernorPromotions` table. If the promotion doesn't exist for the given governor nothing should happen (needs more testing). If the promotion exists but is not accessible yet on the promotion tree, the promotion will be granted. |
+
+#### Returns
+| Return | Type | Description |
+| - | - | - |
+| success | `boolean` | `true` if valid `governorIndex` and `governorPromotionIndex` arguments were passed. `false` otherwise. |
