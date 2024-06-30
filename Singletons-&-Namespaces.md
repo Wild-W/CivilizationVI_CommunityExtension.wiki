@@ -51,3 +51,22 @@ CultureManager.SetGreatWorkPlayer(greatWorkListIndex, somePlayerId)
 -- Add it to one of their cities if possible
 Players[somePlayerId]:GetCities():AddGreatWork(greatWorkListIndex)
 ```
+
+# EmergencyManager
+
+## Static Members
+> 🗣️ **Notice**\
+> Static methods should be indexed with `.`
+
+### ChangePlayerScore
+> 🌙 **Nightly**\
+> This feature isn't released yet.
+
+Changes a player's current score in a certain type of emergency.
+
+#### Parameters
+| Parameter | Type | Description |
+| - | - | - |
+| playerId | `integer` | ID of the player to adjust the emergency score of. |
+| emergencyIndex | `integer` | `Index` column from the `Emergencies` table. |
+| amount | `integer` | Number to adjust the score by. |
