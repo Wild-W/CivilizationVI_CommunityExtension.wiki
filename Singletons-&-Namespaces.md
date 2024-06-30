@@ -53,14 +53,14 @@ Players[somePlayerId]:GetCities():AddGreatWork(greatWorkListIndex)
 ```
 
 # EmergencyManager
+> 🌙 **Nightly**\
+> This feature isn't released yet.
 
 ## Static Members
 > 🗣️ **Notice**\
 > Static methods should be indexed with `.`
 
 ### ChangePlayerScore
-> 🌙 **Nightly**\
-> This feature isn't released yet.
 
 Changes a player's current score in a certain type of emergency.
 
