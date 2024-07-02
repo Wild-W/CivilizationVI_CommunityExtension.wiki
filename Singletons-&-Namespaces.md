@@ -112,3 +112,16 @@ Gets the number that multiplies global monopoly tourism.
 | Return | Type | Description |
 | - | - | - |
 | multiplier | `number` | `1` is the default. |
+
+### GetTourismFromMonopolies
+Gets the total tourism a player gains per turn from monopolies.
+
+#### Parameters
+| Parameter | Type | Description |
+| - | - | - |
+| playerId | `integer` | ID of the player. |
+
+#### Returns
+| Return | Type | Description |
+| - | - | - |
+| tourism | `integer` | Tourism per turn. |
