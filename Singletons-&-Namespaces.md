@@ -61,14 +61,24 @@ Players[somePlayerId]:GetCities():AddGreatWork(greatWorkListIndex)
 > Static methods should be indexed with `.`
 
 ### ChangePlayerScore
-
-Changes a player's current score in a certain type of emergency.
+Changes a player's current score in a COMPETITION emergency.
 
 #### Parameters
 | Parameter | Type | Description |
 | - | - | - |
 | playerId | `integer` | ID of the player to adjust the emergency score of. |
-| emergencyIndex | `integer` | `Index` column from the `Emergencies` table. |
+| emergencyHash | `integer` | `Hash` column from the `Emergencies_XP2` table. |
+| amount | `integer` | Number to adjust the score by. |
+
+### ChangePlayerScore
+Changes a player's current score in an AID_REQUEST or HOSTILE_EMERGENCY emergency.
+
+#### Parameters
+| Parameter | Type | Description |
+| - | - | - |
+| playerId | `integer` | ID of the player to adjust the emergency score of. |
+| emergencyHash | `integer` | `Hash` column from the `Emergencies_XP2` table. |
+| otherPlayerId | `integer` | ID of the player that is being targeted by the emergency. |
 | amount | `integer` | Number to adjust the score by. |
 
 # EconomicManager
