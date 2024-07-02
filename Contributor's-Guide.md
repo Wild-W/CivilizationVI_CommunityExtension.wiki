@@ -29,7 +29,7 @@ Debug symbols are supplementary materials that are generated during the linking 
 
 These symbols aren't meant to be shipped in public releases as their inclusion comprimises the entire program, making it significantly easier for reverse engineers to analyze the binary files.
 
-There are several recorded instances of debug symbols for Gathering Storm's GameCore being leaked in public steam builds. First in 2020 and several more times in 2021 and 2023. Most times the symbols weren't in parity with the DLL the accompanied, so it was impossible to map them accordingly, but all it takes is once.
+There are several recorded instances of debug symbols for Gathering Storm's GameCore being leaked in public steam builds. First in 2020 and several more times in 2021 and 2023. Most times the symbols weren't in parity with the DLL they accompanied, so it was impossible to map them accordingly, but all it takes is once.
 
 To obtain these symbols, open the Steam console by entering this command into your browser's search bar:
 ```
