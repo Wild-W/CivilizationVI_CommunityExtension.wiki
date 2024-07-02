@@ -5,6 +5,7 @@
 > Instanced methods should be indexed with `:` when called.
 
 ### SetAppeal
+Sets a plot's appeal. Will be overwritten unless you lock the appeal with [LockAppeal](#LockAppeal).
 
 #### Parameters
 | Parameter | Type | Description |
@@ -12,11 +13,12 @@
 | appeal | `integer` | Appeal to set the plot to. The game automatically adjusts this each turn. Use [Plot.LockAppeal](#LockAppeal) to prevent it from being adjusted further. |
 
 ### LockAppeal
+Locks or unlocks the appeal from being set. This will not prevent direct memory manipulation.
 
 #### Parameters
 | Parameter | Type | Description |
 | - | - | - |
-| toLock | `boolean` | `true` to lock the appeal, `false` to unlock it. This will not prevent direct memory manipulation. |
+| toLock | `boolean` | `true` to lock the appeal, `false` to unlock it. |
 
 # PlayerCities
 
