@@ -61,7 +61,6 @@ From the downloaded depot, find and add `GameCore_XP2_FinalRelease.map`. Make su
 
 Once that process finishes, click `Window > Script Manager` to open the script manager.
 ![image-3](https://github.com/Wild-W/CivilizationVI_CommunityExtension/assets/39774593/e6febd79-ca01-4c5c-b188-c21013e66e00)
-ng)
 
 Search for "DemangleAll" and double click the script that comes up.
 ![image-4](https://github.com/Wild-W/CivilizationVI_CommunityExtension/assets/39774593/e1c471f2-6ec9-4695-8eb1-a017f2499256)
