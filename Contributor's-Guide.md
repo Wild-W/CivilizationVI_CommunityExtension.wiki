@@ -48,22 +48,27 @@ Navigate to `steamapps\content\app_289070\depot_947510\DLC\Expansion2\Binaries\W
 ### Step 3: Using Ghidra to analyze the binary
 
 In Ghidra, create a new project and click `File > Import File`
+
 ![image](https://github.com/Wild-W/CivilizationVI_CommunityExtension/assets/39774593/f9a11afa-7e2c-4797-8464-35bd8bddcfd2)
 
 Import `GameCore_XP2_FinalRelease.dll` from the downloaded depot. Once it's finished importing, open it and run the analyzer when prompted.
+
 ![image-1](https://github.com/Wild-W/CivilizationVI_CommunityExtension/assets/39774593/0cf93012-223c-4ffb-9eaf-c34863d70ff1)
 
 This should take a while. There's a lot of code to analyze.
 
 Once it's finished, click `File > Add to program` in the Code Browser window. (Not the main window)
+
 ![image-2](https://github.com/Wild-W/CivilizationVI_CommunityExtension/assets/39774593/66e57518-09a9-41ba-81d8-e108b7d90e16)
 
 From the downloaded depot, find and add `GameCore_XP2_FinalRelease.map`. Make sure the format is set to "Microsoft Mapfile"
 
 Once that process finishes, click `Window > Script Manager` to open the script manager.
+
 ![image-3](https://github.com/Wild-W/CivilizationVI_CommunityExtension/assets/39774593/e6febd79-ca01-4c5c-b188-c21013e66e00)
 
 Search for "DemangleAll" and double click the script that comes up.
+
 ![image-4](https://github.com/Wild-W/CivilizationVI_CommunityExtension/assets/39774593/e1c471f2-6ec9-4695-8eb1-a017f2499256)
 
 Congratulations! You now have a clean dissassembly of GameCore with all the symbols mapped!
