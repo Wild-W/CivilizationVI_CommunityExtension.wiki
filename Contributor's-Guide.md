@@ -1,6 +1,7 @@
-# Contributor's Guide
 > 🚧 **Under Construction**\
 > This page is unfinished.
+
+# Contributor's Guide
 
 If you've found your way here, you're likely interested in contributing to the project. This guide is to help you get on track.
 
