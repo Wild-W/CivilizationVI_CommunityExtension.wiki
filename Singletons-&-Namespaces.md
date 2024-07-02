@@ -77,8 +77,8 @@ Changes a player's current score in an AID_REQUEST or HOSTILE_EMERGENCY emergenc
 | Parameter | Type | Description |
 | - | - | - |
 | playerId | `integer` | ID of the player to adjust the emergency score of. |
-| emergencyHash | `integer` | `Hash` column from the `Emergencies_XP2` table. |
 | otherPlayerId | `integer` | ID of the player that is being targeted by the emergency. |
+| emergencyHash | `integer` | `Hash` column from the `Emergencies_XP2` table. |
 | amount | `integer` | Number to adjust the score by. |
 
 # EconomicManager
