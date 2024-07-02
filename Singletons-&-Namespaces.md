@@ -70,3 +70,33 @@ Changes a player's current score in a certain type of emergency.
 | playerId | `integer` | ID of the player to adjust the emergency score of. |
 | emergencyIndex | `integer` | `Index` column from the `Emergencies` table. |
 | amount | `integer` | Number to adjust the score by. |
+
+# EconomicManager
+
+## Static Members
+> 🗣️ **Notice**\
+> Static methods should be indexed with `.`
+
+### SetMonopolyTourismMultiplier
+Sets the number to multiply global monopoly tourism by.
+
+#### Parameters
+| Parameter | Type | Description |
+| - | - | - |
+| amount | `number` | `0` Will remove the tourism bonus altogether. `1` leaves it unchanged. |
+
+### ChangeMonopolyTourismMultiplier
+Adjusts the number to multiply global monopoly tourism by.
+
+#### Parameters
+| Parameter | Type | Description |
+| - | - | - |
+| amount | `number` | Amount to add/subtract from the modifier. |
+
+### GetMonopolyTourismMultiplier
+Gets the number that multiplies global monopoly tourism.
+
+#### Returns
+| Return | Type | Description |
+| - | - | - |
+| multiplier | `number` | `1` is the default. |
