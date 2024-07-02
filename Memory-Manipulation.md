@@ -76,3 +76,8 @@ ObjMem(pPlot, 0x4a, FIELD_SHORT, 900)
 | Address | FieldType | Description |
 | - | - | - |
 | 0xb8 | FIELD_UNSIGNED_INT | The total influence points, multiplied by 256. |
+
+#### Player
+| Address | FieldType | Description |
+| - | - | - |
+| 0xd8 | FIELD_INT | Unknown. |
