@@ -22,6 +22,6 @@ I appreciate your support. I mean that.
 
 [Found a bug](/Wild-W/CivilizationVI_CommunityExtension/issues/new) or want to request a feature? The [issues](/Wild-W/CivilizationVI_CommunityExtension/issues) page is where to go!
 
-Want to help develop this mod? Open a [pull request](/Wild-W/CivilizationVI_CommunityExtension/pulls) or contact me on Discord at wildw.
+Want to help develop this mod? Open a [pull request](/Wild-W/CivilizationVI_CommunityExtension/pulls) or contact me on Discord at wildw. You can find a guide on how to get started with the project [here](/Wild-W/CivilizationVI_CommunityExtension/wiki/Contributors-guide).
 
 To support me financially, you can donate to my [Ko-fi](https://ko-fi.com/wildw)!
