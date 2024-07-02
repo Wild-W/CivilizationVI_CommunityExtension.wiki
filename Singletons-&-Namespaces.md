@@ -72,6 +72,8 @@ Changes a player's current score in a certain type of emergency.
 | amount | `integer` | Number to adjust the score by. |
 
 # EconomicManager
+> 🌙 **Nightly**\
+> This feature isn't released yet.
 
 ## Static Members
 > 🗣️ **Notice**\
