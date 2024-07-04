@@ -134,10 +134,14 @@ Gets the number that multiplies global monopoly tourism.
 ### GetMonopolyTourismMultiplier
 Gets the number that multiplies a player's monopoly tourism.
 
+#### Parameters
+| Parameters | Type | Description |
+| - | - | - |
+| playerId | `integer` | ID of the player. |
+
 #### Returns
 | Return | Type | Description |
 | - | - | - |
-| playerId | `integer` | ID of the player. |
 | multiplier | `number` | `1` is the default. |
 
 ### GetTourismFromMonopolies
