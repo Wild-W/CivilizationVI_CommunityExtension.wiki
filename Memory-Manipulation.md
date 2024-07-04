@@ -86,3 +86,4 @@ ObjMem(pPlot, 0x4a, FIELD_SHORT, 900)
 | Address | FieldType | Description |
 | - | - | - |
 | 0xc | FIELD_INT | The amount of experience. |
+| 0x10 | FIELD_INT | Level of the unit. |
