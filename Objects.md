@@ -87,8 +87,6 @@ Changes the number of grievances between players. Does not immediately update UI
 > Instanced methods should be indexed with `:` when called.
 
 ### PromoteGovernor
-> 🌙 **Nightly**\
-> This feature isn't released yet.
 
 Spends a governor title and assigns a promotion to a player's governor. Governor titles spent can be higher than the number earned, so you should balance each call of `PromoteGovernor` with `ChangeGovernorPoints(1)` or manually adjust the counters with memory manipulation.
 
