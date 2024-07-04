@@ -60,7 +60,7 @@ Players[somePlayerId]:GetCities():AddGreatWork(greatWorkListIndex)
 > 🗣️ **Notice**\
 > Static methods should be indexed with `.`
 
-### ChangePlayerScore
+### ChangePlayerScore _#1_
 Changes a player's current score in a COMPETITION emergency.
 
 #### Parameters
@@ -70,7 +70,7 @@ Changes a player's current score in a COMPETITION emergency.
 | emergencyHash | `integer` | `Hash` column from the `Emergencies_XP2` table. |
 | amount | `integer` | Number to adjust the score by. |
 
-### ChangePlayerScore
+### ChangePlayerScore _#2_
 Changes a player's current score in an AID_REQUEST or HOSTILE_EMERGENCY emergency.
 
 #### Parameters
@@ -89,7 +89,7 @@ Changes a player's current score in an AID_REQUEST or HOSTILE_EMERGENCY emergenc
 > 🗣️ **Notice**\
 > Static methods should be indexed with `.`
 
-### SetMonopolyTourismMultiplier
+### SetMonopolyTourismMultiplier _#1_
 Sets the number to multiply global monopoly tourism by.
 
 #### Parameters
@@ -97,7 +97,7 @@ Sets the number to multiply global monopoly tourism by.
 | - | - | - |
 | amount | `number` | `0` will remove the tourism bonus altogether. `1` leaves it unchanged. |
 
-### SetMonopolyTourismMultiplier
+### SetMonopolyTourismMultiplier _#2_
 Sets the number to multiply player monopoly tourism by.
 
 #### Parameters
@@ -106,7 +106,7 @@ Sets the number to multiply player monopoly tourism by.
 | playerId | `integer` | ID of the player. |
 | amount | `number` | `0` will remove the tourism bonus altogether. `1` leaves it unchanged. |
 
-### ChangeMonopolyTourismMultiplier
+### ChangeMonopolyTourismMultiplier _#1_
 Adjusts the number to multiply global monopoly tourism by.
 
 #### Parameters
@@ -114,7 +114,7 @@ Adjusts the number to multiply global monopoly tourism by.
 | - | - | - |
 | amount | `number` | Amount to add/subtract from the modifier. |
 
-### ChangeMonopolyTourismMultiplier
+### ChangeMonopolyTourismMultiplier _#2_
 Adjusts the number to multiply player monopoly tourism by.
 
 #### Parameters
@@ -123,7 +123,7 @@ Adjusts the number to multiply player monopoly tourism by.
 | playerId | `integer` | ID of the player. |
 | amount | `number` | Amount to add/subtract from the modifier. |
 
-### GetMonopolyTourismMultiplier
+### GetMonopolyTourismMultiplier _#1_
 Gets the number that multiplies global monopoly tourism.
 
 #### Returns
@@ -131,7 +131,7 @@ Gets the number that multiplies global monopoly tourism.
 | - | - | - |
 | multiplier | `number` | `1` is the default. |
 
-### GetMonopolyTourismMultiplier
+### GetMonopolyTourismMultiplier _#2_
 Gets the number that multiplies a player's monopoly tourism.
 
 #### Parameters
