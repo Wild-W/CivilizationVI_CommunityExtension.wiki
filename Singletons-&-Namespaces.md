@@ -53,8 +53,6 @@ Players[somePlayerId]:GetCities():AddGreatWork(greatWorkListIndex)
 ```
 
 # EmergencyManager
-> 🌙 **Nightly**\
-> This feature isn't released yet.
 
 ## Static Members
 > 🗣️ **Notice**\
@@ -82,8 +80,6 @@ Changes a player's current score in an AID_REQUEST or HOSTILE_EMERGENCY emergenc
 | amount | `integer` | Number to adjust the score by. |
 
 # EconomicManager
-> 🌙 **Nightly**\
-> This feature isn't released yet.
 
 ## Static Members
 > 🗣️ **Notice**\
