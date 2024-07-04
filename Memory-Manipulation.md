@@ -85,5 +85,10 @@ ObjMem(pPlot, 0x4a, FIELD_SHORT, 900)
 #### UnitExperience
 | Address | FieldType | Description |
 | - | - | - |
-| 0xc | FIELD_INT | The amount of experience. |
-| 0x10 | FIELD_INT | Level of the unit. |
+| 0xc | FIELD_INT | The amount of experience |
+| 0x10 | FIELD_INT | Level of the unit |
+
+#### Unit
+| Address | FieldType | Description |
+| - | - | - |
+| 0x128 | FIELD_INT | The playerId of the unit's owner. Simply setting this is not enough to gift a unit |
