@@ -16,8 +16,8 @@ Inspired by [LunaLua](https://github.com/WohlSoft/LunaLua)
 | FIELD_UNSIGNED_SHORT | 2 | `unsigned short` | 2 bytes |
 | FIELD_INT | 3 | `int` | 4 bytes |
 | FIELD_UNSIGNED_INT | 4 | `unsigned int` | 4 bytes |
-| FIELD_LONG_LONG_INT | 5 | `long long int` | 8 bytes |
-| FIELD_UNSIGNED_LONG_LONG_INT | 6 | `unsigned long long int` | 8 bytes |
+| FIELD_LONGLONG | 5 | `long long int` | 8 bytes |
+| FIELD_UNSIGNED_LONGLONG | 6 | `unsigned long long int` | 8 bytes |
 | FIELD_CHAR | 7 | `char` | 1 byte |
 | FIELD_FLOAT | 8 | `float` | 4 bytes |
 | FIELD_DOUBLE | 9 | `double` | 8 bytes |
@@ -32,12 +32,12 @@ Manipulates and returns global GameCore memory. *Usually not that useful, for mo
 | - | - | - |
 | address | `integer` | Offset address to a piece of memory in GameCore. |
 | fieldType | `FieldType` | The type of memory stored at the address. This information is used to interpret and modify the data correctly. |
-| newValue | `number\|string\|nil` | The new value to be stored in the address. Optional. |
+| newValue | `number\|string\|boolean\|nil` | The new value to be stored in the address. Optional. |
 
 #### Returns
 | Return | Type | Description |
 | - | - | - |
-| value | `string\|number\|nil` | The value at the address. `nil` if a third argument is passed. |
+| value | `number\|string\|boolean\|nil` | The value at the address. `nil` if a third argument is passed. |
 
 ### ObjMem
 Manipulates and returns instanced memory.
@@ -48,12 +48,12 @@ Manipulates and returns instanced memory.
 | object | `object` | A valid object with the `__instance` field. |
 | address | `integer` | Offset address to a piece of memory in GameCore. |
 | fieldType | `FieldType` | The type of memory stored at the address. This information is used to interpret and modify the data correctly. |
-| newValue | `number\|string\|nil` | The new value to be stored in the address. Optional. |
+| newValue | `number\|string\|boolean\|nil` | The new value to be stored in the address. Optional. |
 
 #### Returns
 | Return | Type | Description |
 | - | - | - |
-| value | `string\|number\|nil` | The value at the address. `nil` if a third argument is passed. |
+| value | `number\|string\|boolean\|nil` | The value at the address. `nil` if a third argument is passed. |
 
 #### Example
 ```lua
