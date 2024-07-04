@@ -95,7 +95,16 @@ Sets the number to multiply global monopoly tourism by.
 #### Parameters
 | Parameter | Type | Description |
 | - | - | - |
-| amount | `number` | `0` Will remove the tourism bonus altogether. `1` leaves it unchanged. |
+| amount | `number` | `0` will remove the tourism bonus altogether. `1` leaves it unchanged. |
+
+### SetMonopolyTourismMultiplier
+Sets the number to multiply player monopoly tourism by.
+
+#### Parameters
+| Parameter | Type | Description |
+| - | - | - |
+| playerId | `integer` | ID of the player. |
+| amount | `number` | `0` will remove the tourism bonus altogether. `1` leaves it unchanged. |
 
 ### ChangeMonopolyTourismMultiplier
 Adjusts the number to multiply global monopoly tourism by.
@@ -105,12 +114,30 @@ Adjusts the number to multiply global monopoly tourism by.
 | - | - | - |
 | amount | `number` | Amount to add/subtract from the modifier. |
 
+### ChangeMonopolyTourismMultiplier
+Adjusts the number to multiply player monopoly tourism by.
+
+#### Parameters
+| Parameter | Type | Description |
+| - | - | - |
+| playerId | `integer` | ID of the player. |
+| amount | `number` | Amount to add/subtract from the modifier. |
+
 ### GetMonopolyTourismMultiplier
 Gets the number that multiplies global monopoly tourism.
 
 #### Returns
 | Return | Type | Description |
 | - | - | - |
+| multiplier | `number` | `1` is the default. |
+
+### GetMonopolyTourismMultiplier
+Gets the number that multiplies a player's monopoly tourism.
+
+#### Returns
+| Return | Type | Description |
+| - | - | - |
+| playerId | `integer` | ID of the player. |
 | multiplier | `number` | `1` is the default. |
 
 ### GetTourismFromMonopolies
