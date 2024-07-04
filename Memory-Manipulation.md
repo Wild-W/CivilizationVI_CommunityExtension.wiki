@@ -16,8 +16,8 @@ Inspired by [LunaLua](https://github.com/WohlSoft/LunaLua)
 | FIELD_UNSIGNED_SHORT | 2 | `unsigned short` | 2 bytes |
 | FIELD_INT | 3 | `int` | 4 bytes |
 | FIELD_UNSIGNED_INT | 4 | `unsigned int` | 4 bytes |
-| FIELD_LONGLONG | 5 | `long long int` | 8 bytes |
-| FIELD_UNSIGNED_LONGLONG | 6 | `unsigned long long int` | 8 bytes |
+| FIELD_LONG_LONG | 5 | `long long int` | 8 bytes |
+| FIELD_UNSIGNED_LONG_LONG | 6 | `unsigned long long int` | 8 bytes |
 | FIELD_CHAR | 7 | `char` | 1 byte |
 | FIELD_FLOAT | 8 | `float` | 4 bytes |
 | FIELD_DOUBLE | 9 | `double` | 8 bytes |
