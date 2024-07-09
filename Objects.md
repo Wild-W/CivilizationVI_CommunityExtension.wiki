@@ -107,7 +107,7 @@ Neutralizes a governor.
 | Parameter | Type | Description |
 | - | - | - |
 | governorIndex | `integer` | `Index` column from the `Governors` table. |
-| neutralizedTurns | `integer` | Number of turns to neutralize. For indefinite periods, use `-1`. |
+| neutralizedTurns | `integer` | Number of turns to neutralize. |
 
 ### ChangeNeutralizedTurns
 Changes number of turns left until no longer neutralized.
@@ -127,7 +127,7 @@ Unknown. Estimated use: Gets the number of `EFFECT_ADJUST_NEUTRALIZE_INDEFINITEL
 | count | `integer` | Total count of `EFFECT_ADJUST_NEUTRALIZE_INDEFINITELY`. |
 
 ### ChangeNeutralizedIndefinitely
-Unknown. Estimated use: Changes number of `EFFECT_ADJUST_NEUTRALIZE_INDEFINITELY` modifiers attached. Necessary to use this to neutralize a governor indefinitely.
+Unknown. Estimated use: Changes number of `EFFECT_ADJUST_NEUTRALIZE_INDEFINITELY` modifiers attached. Can be used to prevent a player from using any governors.
 
 #### Parameters
 | Parameter | Type | Description |
