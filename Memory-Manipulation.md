@@ -23,6 +23,7 @@ Inspired by [LunaLua](https://github.com/WohlSoft/LunaLua)
 | FIELD_DOUBLE | 9 | `double` | 8 bytes |
 | FIELD_C_STRING | 10 | `char*` | 8 bytes |
 | FIELD_BOOL | 11 | `bool` | 1 byte |
+| FIELD_POINTER | 12 `unsigned long long int` | 8 bytes |
 
 ### Mem
 Manipulates and returns global GameCore memory. *Usually not that useful, for most purposes you'll want [ObjMem](#ObjMem)*.
