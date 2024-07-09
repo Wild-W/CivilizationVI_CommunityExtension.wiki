@@ -1,5 +1,5 @@
 # Memory Manipulation
-One of the core features of this mod is the ability to directly fetch and manipulate program memory during runtime. What this means for you, the mod creator, is that you can change *any*[^1] number or string that exists within the game, provided you know its virtual address.
+One of the core features of this mod is the ability to directly fetch and manipulate program memory during runtime. What this means for you, the mod creator, is that you can change *any*<sup>[1](#footnote1)</sup> number or string that exists within the game, provided you know its virtual address.
 
 Inspired by [LunaLua](https://github.com/WohlSoft/LunaLua)
 > ⚠️ **Warning**\
@@ -93,4 +93,4 @@ ObjMem(pPlot, 0x4a, FIELD_SHORT, 900)
 | - | - | - |
 | 0x128 | FIELD_INT | The playerId of the unit's owner. Simply setting this is not enough to gift a unit |
 
-[^1]: Trying to overwrite executable memory will result in an error. Not because it isn't possible but because it's dangerous and highly suspicious.
+<a name="footnote1">1</a>: Trying to overwrite executable memory will result in an error. Not because it isn't possible but because it's dangerous and highly suspicious.
