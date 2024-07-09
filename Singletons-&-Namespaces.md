@@ -152,3 +152,43 @@ Gets the total tourism a player gains per turn from monopolies.
 | Return | Type | Description |
 | - | - | - |
 | tourism | `integer` | Tourism per turn. |
+
+# GovernorManager
+
+## Static Members
+> 🗣️ **Notice**\
+> Static methods should be indexed with `.`
+
+### GetTurnsToEstablishDelay
+Gets the number of turns that modifies the turns it takes a governor to establish.
+
+#### Parameters
+| Parameter | Type | Description |
+| - | - | - |
+| playerId | `integer` | ID of the player. |
+| governorHash | `integer` | `Hash` column from the `Governors` table. |
+
+#### Returns
+| Return | Type | Description |
+| - | - | - |
+| turns | `integer` | Turn delay. |
+
+### SetTurnsToEstablishDelay
+Sets the number of turns that modifies the turns it takes a governor to establish.
+
+#### Parameters
+| Parameter | Type | Description |
+| - | - | - |
+| playerId | `integer` | ID of the player. |
+| governorHash | `integer` | `Hash` column from the `Governors` table. |
+| amount | `integer` | Number of turns. |
+
+### ChangeTurnsToEstablishDelay
+Changes the number of turns that modifies the turns it takes a governor to establish.
+
+#### Parameters
+| Parameter | Type | Description |
+| - | - | - |
+| playerId | `integer` | ID of the player. |
+| governorHash | `integer` | `Hash` column from the `Governors` table. |
+| amount | `integer` | Number of turns. |
