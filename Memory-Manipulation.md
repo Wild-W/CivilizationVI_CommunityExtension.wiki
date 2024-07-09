@@ -93,4 +93,6 @@ ObjMem(pPlot, 0x4a, FIELD_SHORT, 900)
 | - | - | - |
 | 0x128 | FIELD_INT | The playerId of the unit's owner. Simply setting this is not enough to gift a unit |
 
+---
+
 <a name="footnote1">1</a>: Trying to overwrite executable memory will result in an error. Not because it isn't possible but because it's dangerous and highly suspicious.
