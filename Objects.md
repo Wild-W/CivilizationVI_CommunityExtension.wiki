@@ -87,7 +87,6 @@ Changes the number of grievances between players. Does not immediately update UI
 > Instanced methods should be indexed with `:` when called.
 
 ### PromoteGovernor
-
 Spends a governor title and assigns a promotion to a player's governor. Governor titles spent can be higher than the number earned, so you should balance each call of `PromoteGovernor` with `ChangeGovernorPoints(1)` or manually adjust the counters with memory manipulation.
 
 #### Parameters
@@ -100,3 +99,47 @@ Spends a governor title and assigns a promotion to a player's governor. Governor
 | Return | Type | Description |
 | - | - | - |
 | success | `boolean` | `true` if valid `governorIndex` and `governorPromotionIndex` arguments were passed. `false` otherwise. |
+
+### NeutralizeGovernor
+Neutralizes a governor.
+
+#### Parameters
+| Parameter | Type | Description |
+| - | - | - |
+| governorIndex | `integer` | `Index` column from the `Governors` table. |
+| neutralizedTurns | `integer` | Number of turns to neutralize. For indefinite periods, use `-1`. |
+
+### ChangeNeutralizedTurns
+Changes number of turns left until no longer neutralized.
+
+#### Parameters
+| Parameter | Type | Description |
+| - | - | - |
+| governorIndex | `integer` | `Index` column from the `Governors` table. |
+| neutralizedTurns | `integer` | Number of turns to add to neutralized period. Can be negative. |
+
+### GetNeutralizedIndefinitely
+Unknown. Estimated use: Gets the number of `EFFECT_ADJUST_NEUTRALIZE_INDEFINITELY` modifiers attached.
+
+#### Returns
+| Return | Type | Description |
+| - | - | - |
+| count | `integer` | Total count of `EFFECT_ADJUST_NEUTRALIZE_INDEFINITELY`. |
+
+### ChangeNeutralizedIndefinitely
+Unknown. Estimated use: Changes number of `EFFECT_ADJUST_NEUTRALIZE_INDEFINITELY` modifiers attached. Necessary to use this to neutralize a governor indefinitely.
+
+#### Parameters
+| Parameter | Type | Description |
+| - | - | - |
+| amount | `integer` | A value of `1` adds. A value of `-1` removes. |
+
+### UnassignGovernor
+Unassigns a governor from a city.
+
+#### Parameters
+| Parameter | Type | Description |
+| - | - | - |
+| governorIndex | `integer` | `Index` column from the `Governors` table. |
+| unknown1 | `boolean` | Usually `false`. |
+| unknown2 | `boolean` | Usually `true`. |
