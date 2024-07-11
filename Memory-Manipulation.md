@@ -65,14 +65,14 @@ ObjMem(pPlot, 0x4a, FIELD_SHORT, 900)
 ```
 
 ### RegisterCallEvent
-Registers an event callback at a function in GameCore memory. Captures 4 or less arguments.
+Registers an event callback at a function in GameCore memory. Captures four or less arguments.
 
 #### Parameters
 | Parameter | Type | Description |
 | - | - | - |
-| callback | `function` | A valid object with the `__instance` field. |
+| callback | `function` | A function with up to four arguments. |
 | address | `integer` | Offset address to function in GameCore. |
-| parameters | `FieldType[]` | An array of `FieldType`; denotes the number of parameters (up to 4) and their types. |
+| parameters | `FieldType[]` | An array of `FieldType`; denotes the number of parameters (up to four) and their types. |
 
 #### Example
 ```lua
