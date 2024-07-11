@@ -64,6 +64,26 @@ local appeal = ObjMem(pPlot, 0x4a, FIELD_SHORT)
 ObjMem(pPlot, 0x4a, FIELD_SHORT, 900)
 ```
 
+### RegisterCallEvent
+Registers an event callback at a function in GameCore memory. Captures 4 or less arguments.
+
+#### Parameters
+| Parameter | Type | Description |
+| - | - | - |
+| callback | `function` | A valid object with the `__instance` field. |
+| address | `integer` | Offset address to function in GameCore. |
+| parameters | `FieldType[]` | An array of `FieldType`; denotes the number of parameters (up to 4) and their types. |
+
+#### Example
+```lua
+function OnPlayerUnitsDestroy(playerUnitsAddress, unitInstanceAddress)
+    local unit = UnitManager.GetInstance(unitInstanceAddress)
+    print("Unit destroyed at: x=" .. unit:GetX() .. ", y=" .. unit:GetY() .. "!")
+end
+
+RegisterCallEvent(OnPlayerUnitsDestroy, 0x34d4e0, { FIELD_POINTER, FIELD_POINTER })
+```
+
 ## Known offsets
 
 ### Instanced
