@@ -167,6 +167,7 @@ Gets the number of turns that modifies the turns it takes a governor to establis
 | - | - | - |
 | playerId | `integer` | ID of the player. |
 | governorHash | `integer` | `Hash` column from the `Governors` table. |
+| ui | `boolean` | If `true`, check for the delay visible from the Governors panel. If `false`, check for the delay that actually influences the time it takes to establish. |
 
 #### Returns
 | Return | Type | Description |
@@ -182,6 +183,7 @@ Sets the number of turns that modifies the turns it takes a governor to establis
 | playerId | `integer` | ID of the player. |
 | governorHash | `integer` | `Hash` column from the `Governors` table. |
 | amount | `integer` | Number of turns. |
+| updateUi | `boolean` | Whether to update the Governors' screen TurnsToEstablish counter. |
 
 ### ChangeTurnsToEstablishDelay
 Changes the number of turns that modifies the turns it takes a governor to establish.
@@ -192,3 +194,4 @@ Changes the number of turns that modifies the turns it takes a governor to estab
 | playerId | `integer` | ID of the player. |
 | governorHash | `integer` | `Hash` column from the `Governors` table. |
 | amount | `integer` | Number of turns. |
+| updateUi | `boolean` | Whether to update the Governors panel. |
