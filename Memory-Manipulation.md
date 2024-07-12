@@ -65,8 +65,9 @@ ObjMem(pPlot, 0x4a, FIELD_SHORT, 900)
 ```
 
 ### RegisterCallEvent
-> 🚧 **Under construction**
+> 🚧 **Under construction**\
 > This feature is yet to function properly. Avoid using.
+
 Registers an event callback at a function in GameCore memory. Captures four or less arguments.
 
 #### Parameters
