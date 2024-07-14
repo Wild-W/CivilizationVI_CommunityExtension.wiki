@@ -215,7 +215,7 @@ Gets a unit from its virtual address.
 #### Returns
 | Parameter | Type | Description |
 | - | - | - |
-| unit | `Unit|nil` | A unit object. |
+| unit | `Unit\|nil` | A unit object. |
 
 ### ChangeOwner
 Changes the owner of a unit.
