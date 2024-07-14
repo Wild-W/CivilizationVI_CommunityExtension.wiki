@@ -195,3 +195,40 @@ Changes the number of turns that modifies the turns it takes a governor to estab
 | governorHash | `integer` | `Hash` column from the `Governors` table. |
 | amount | `integer` | Number of turns. |
 | updateUi | `boolean` | Whether to update the Governors panel. |
+
+# UnitManager
+> 🌙 **Nightly**\
+> This feature isn't released yet.
+
+## Static Members
+> 🗣️ **Notice**\
+> Static methods should be indexed with `.`
+
+### GetInstance
+Gets a unit from its virtual address.
+
+#### Parameters
+| Parameter | Type | Description |
+| - | - | - |
+| address | `number` | Address of the unit. |
+
+#### Returns
+| Parameter | Type | Description |
+| - | - | - |
+| unit | `Unit|nil` | A unit object. |
+
+### ChangeOwner
+Changes the owner of a unit.
+
+#### Parameters
+| Parameter | Type | Description |
+| - | - | - |
+| unit | `Unit` | Unit to transfer ownership of. |
+| playerId | `integer` | ID of the player to receive the unit. |
+| b1 | `boolean` | Unknown. Usually `false`. |
+| b2 | `boolean` | Unknown. Usually `false`. |
+
+#### Returns
+| Parameter | Type | Description |
+| - | - | - |
+| newUnit | `Unit` | The unit after it gets transferred. |
