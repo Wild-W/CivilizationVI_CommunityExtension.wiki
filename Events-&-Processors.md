@@ -39,4 +39,4 @@ end)
 
 | Name | Info Parameters | Description |
 | - | - | - |
-| DistrictTargetChooser | <br>`PlayerId: number`,<br>`OutcomeType: number`,<br>`DistrictIndex: number` | Original algorithm scores districts by the number of buildings they can construct for them across entire empire.<br>} |
+| DistrictTargetChooser | `PlayerId: number`, `OutcomeType: number`, `DistrictIndex: number` | Original algorithm scores districts by the number of buildings they can construct for them across entire empire. |
