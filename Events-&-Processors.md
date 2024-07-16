@@ -3,6 +3,7 @@
 > This feature isn't released yet.
 
 ## Processors
+Event dispatch system which influences function execution.
 
 ### RegisterProcessor
 
@@ -33,3 +34,9 @@ RegisterProcessor("DistrictTargetChooser", function (info)
     return true -- Return true to stop execution. Return false to pass execution to original function.
 end)
 ```
+
+### Available processors
+
+| Name | Info Parameters | Description |
+| - | - | - |
+| DistrictTargetChooser | ```lua{\n  PlayerId: number -- const\n OutcomeType: number -- const\n DistrictIndex: number -- mutable``` | Original algorithm scores districts by the number of buildings they can construct for them across entire empire. |
