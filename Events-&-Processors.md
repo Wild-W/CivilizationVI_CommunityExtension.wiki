@@ -10,8 +10,8 @@
 
 | Parameter | Type | Description |
 | - | - | - |
-| processor | `function` | Lua function to process data. |
 | name | `string` | Name of the processor. |
+| processor | `function` | Lua function to process data. |
 
 #### Example
 
