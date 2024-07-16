@@ -39,4 +39,4 @@ end)
 
 | Name | Info Parameters | Description |
 | - | - | - |
-| DistrictTargetChooser | ```lua{\n  PlayerId: number -- const\n OutcomeType: number -- const\n DistrictIndex: number -- mutable``` | Original algorithm scores districts by the number of buildings they can construct for them across entire empire. |
+| DistrictTargetChooser | `{\n  PlayerId: number -- const\n OutcomeType: number -- const\n DistrictIndex: number -- mutable` | Original algorithm scores districts by the number of buildings they can construct for them across entire empire. |
