@@ -1,0 +1,33 @@
+# Events & Processors
+> 🌙 **Nightly**\
+> This feature isn't released yet.
+
+## Processors
+
+### RegisterProcessor
+
+#### Parameters
+
+| Parameter | Type | Description |
+| - | - | - |
+| processor | `function` | Lua function to process data. |
+| name | `string` | Name of the processor. |
+
+#### Example
+
+```lua
+-- The ai will always choose to vote for the city center on the urban development congress resolution
+-- Additionally, print the other inputted parameters
+RegisterProcessor("DistrictTargetChooser", function (info)
+    local outcomeType: string
+    if info.outcomeType == OutcomeTypes.A then
+        outcomeType = "A"
+    else if info.outcomeType == OutcomeTypes.B then
+        outcomeType = "B"
+    end
+
+    print("Player Id: " .. tostring(info.PlayerId))
+    print("Outcome type: " .. outcomeType)
+    info.DistrictIndex = GameInfo.Districts.CITY_CENTER.Index
+end)
+```
