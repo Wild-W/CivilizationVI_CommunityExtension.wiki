@@ -23,7 +23,7 @@ RegisterProcessor("DistrictTargetChooser", function (info)
     local outcomeType: string
     if info.outcomeType == OutcomeTypes.A then
         outcomeType = "A"
-    else if info.outcomeType == OutcomeTypes.B then
+    elseif info.outcomeType == OutcomeTypes.B then
         outcomeType = "B"
     end
 
