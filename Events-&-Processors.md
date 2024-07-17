@@ -37,6 +37,6 @@ end)
 
 ### Available processors
 
-| Name | Info Parameters | Description |
-| - | - | - |
-| DistrictTargetChooser | `PlayerId: number`, `OutcomeType: number`, `DistrictIndex: number` | Original algorithm scores districts by the sum total of buildings that can be constructed for that district across the player's empire. |
+| Name | Immutable Parameters | Mutable Parameters | Description |
+| - | - | - | - |
+| DistrictTargetChooser | `PlayerId: number`, `OutcomeType: number` | `DistrictIndex: number` | Original algorithm scores districts by the sum total of buildings that can be constructed for that district across the player's empire. |
