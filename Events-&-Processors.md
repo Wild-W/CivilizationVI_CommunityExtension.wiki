@@ -29,7 +29,7 @@ RegisterProcessor("DistrictTargetChooser", function (info)
 
     print("Player Id: " .. tostring(info.PlayerId))
     print("Outcome type: " .. outcomeType)
-    info.DistrictIndex = GameInfo.Districts.CITY_CENTER.Index
+    info.DistrictIndex = GameInfo.Districts.DISTRICT_CITY_CENTER.Index
 
     return true -- Return true to stop execution. Return false to pass execution to original function.
 end)
