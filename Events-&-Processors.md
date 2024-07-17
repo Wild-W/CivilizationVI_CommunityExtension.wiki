@@ -21,9 +21,9 @@ Event dispatch system which influences function execution.
 -- Additionally, print the other inputted parameters
 RegisterProcessor("DistrictTargetChooser", function (info)
     local outcomeType: string
-    if info.outcomeType == OutcomeTypes.A then
+    if info.OutcomeType == OutcomeTypes.A then
         outcomeType = "A"
-    elseif info.outcomeType == OutcomeTypes.B then
+    elseif info.OutcomeType == OutcomeTypes.B then
         outcomeType = "B"
     end
 
