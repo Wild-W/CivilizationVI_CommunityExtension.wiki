@@ -8,6 +8,7 @@ This project is only in its infancy, but it's still mighty powerful!
 * Lua (HavokScript) extensions
   * Direct [memory manipulation](/Wild-W/CivilizationVI_CommunityExtension/wiki/Memory-Manipulation)
   * New methods and objects (Check the sidebar)
+  * Dynamic [event systems](/Wild-W/CivilizationVI_CommunityExtension/wiki/Events-&-Processors)
 * Database extensions
   * Currently unsupported, but planned!
 
