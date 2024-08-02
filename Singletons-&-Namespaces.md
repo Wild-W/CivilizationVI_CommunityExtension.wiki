@@ -243,7 +243,7 @@ Creates a 4 plot-sized national park.
 | - | - | - |
 | playerId | `integer` | Player that owns the park. |
 | plotX | `integer` | X coordinate of the bottom plot. Must be a plot that is owned by the player. |
-| plotY | `boolean` | Y coordinate of the bottom plot. Must be a plot that is owned by the player. |
+| plotY | `integer` | Y coordinate of the bottom plot. Must be a plot that is owned by the player. |
 
 ### FindPark
 Gets the park at a certain coordinate.
@@ -252,7 +252,7 @@ Gets the park at a certain coordinate.
 | Parameter | Type | Description |
 | - | - | - |
 | plotX | `integer` | X coordinate of a plot. |
-| plotY | `boolean` | Y coordinate of a plot. |
+| plotY | `integer` | Y coordinate of a plot. |
 
 #### Returns
 | Return | Type | Description |
