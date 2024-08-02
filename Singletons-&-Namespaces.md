@@ -197,9 +197,6 @@ Changes the number of turns that modifies the turns it takes a governor to estab
 | updateUi | `boolean` | Whether to update the Governors panel. |
 
 # UnitManager
-> 🌙 **Nightly**\
-> This feature isn't released yet.
-
 ## Static Members
 > 🗣️ **Notice**\
 > Static methods should be indexed with `.`
@@ -229,6 +226,43 @@ Changes the owner of a unit.
 | b2 | `boolean` | Unknown. Usually `false`. |
 
 #### Returns
-| Parameter | Type | Description |
+| Return | Type | Description |
 | - | - | - |
 | newUnit | `Unit` | The unit after it gets transferred. |
+
+# NationalParks
+## Static Members
+> 🗣️ **Notice**\
+> Static methods should be indexed with `.`
+
+### DesignatePark
+Creates a 4 plot-sized national park.
+
+#### Parameters
+| Parameter | Type | Description |
+| - | - | - |
+| playerId | `integer` | Player that owns the park. |
+| plotX | `integer` | X coordinate of the bottom plot. Must be a plot that is owned by the player. |
+| plotY | `boolean` | Y coordinate of the bottom plot. Must be a plot that is owned by the player. |
+
+### FindPark
+Gets the park at a certain coordinate.
+
+#### Parameters
+| Parameter | Type | Description |
+| - | - | - |
+| plotX | `integer` | X coordinate of a plot. |
+| plotY | `boolean` | Y coordinate of a plot. |
+
+#### Returns
+| Return | Type | Description |
+| - | - | - |
+| parkData | `userdata` | ParkData Struct. [Reference](https://docs.google.com/spreadsheets/d/1Yj7WHB0quLIVaXJFz7osZCkhX2WIxP7Y_CkBkRmQvkU/edit?usp=sharing) |
+
+### RestoreVisualState
+Gets the park at a certain coordinate.
+
+#### Parameters
+| Parameter | Type | Description |
+| - | - | - |
+| parkData | `userdata` | ParkData Struct. [Reference](https://docs.google.com/spreadsheets/d/1Yj7WHB0quLIVaXJFz7osZCkhX2WIxP7Y_CkBkRmQvkU/edit?usp=sharing) |
