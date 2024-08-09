@@ -54,7 +54,7 @@ Manipulates and returns instanced memory.
 #### Returns
 | Return | Type | Description |
 | - | - | - |
-| value | `number\|string\|boolean\|nil` | The value at the address. `nil` if a third argument is passed. |
+| value | `number\|string\|boolean\|nil` | The value at the address. `nil` if a fourth argument is passed. |
 
 #### Example
 ```lua
