@@ -1,6 +1,6 @@
 # Events & Processors
-> 🌙 **Nightly**\
-> This feature isn't released yet.
+> [!WARNING]
+> RegisterProcessor suffers from potential race conditions. Every so often it could crash the game! (Though rarely)
 
 ## Processors
 Event dispatch system which influences function execution.
