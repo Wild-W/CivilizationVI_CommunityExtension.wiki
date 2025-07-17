@@ -37,9 +37,9 @@ steam://open/console
 ```
 Once it's open, run this command to download the correct manifest. It will only work if you own Gathering Storm.
 ```
-download_depot 289070 947510 255098719979375427
+download_depot 289070 947510 2550987199793754278
 ```
-Here, `289070` means Civ VI, `947510` points to one of its depots, and `255098719979375427` is the manifest for one of that depot's updates.
+Here, `289070` means Civ VI, `947510` points to one of its depots, and `2550987199793754278` is the manifest for one of that depot's updates.
 
 It may take time for the download to complete, and steam may not tell you when it's ready, so proceed.
 
